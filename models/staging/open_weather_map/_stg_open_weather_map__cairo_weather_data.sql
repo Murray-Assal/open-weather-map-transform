@@ -1,6 +1,5 @@
 select
     id,
-    timezone as location,
     sunrise,
     sunset,
     temp,
