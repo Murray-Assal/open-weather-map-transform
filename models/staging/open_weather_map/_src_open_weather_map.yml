@@ -1,0 +1,39 @@
+sources:
+  - name: open_weather_map
+    description: Source data from Open Weather Map API
+    database: raw
+    schema: open_weather_map
+    tables:
+      - name: cairo_weather_data
+        description: Raw weather data collected from Open Weather Map API
+        columns:
+          - name: id
+            description: primary key
+            data_tests:
+              - unique
+              - not_null
+          - name: timezone
+            description: Timezone of the location
+          - name: sunrise
+            description: Sunrise time in timestamp
+          - name: sunset
+            description: Sunset time in timestamp
+          - name: temp
+            description: Temperature in celsius
+          - name: feels_like
+            description: Parameter that accounts for the human perception of weather in celsuis
+          - name: pressure
+            description: Atmospheric pressure on the sea level, hPa
+          - name: humidity
+            description: Humidity percentage
+          - name: dew_point
+            description: Atmospheric temperature (varying according to pressure and humidity) below which water droplets begin to condense and dew can form.
+          - name: cloud
+            description: Cloudiness percentage
+          - name: visibility
+            description: Average visibility in meters
+          - name: wind_speed
+            description: Wind speed in meter/sec
+          - name: wind_deg
+            description: Wind direction in degrees
+        
